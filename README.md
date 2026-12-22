@@ -18,7 +18,7 @@ L'endpoint è utilizzabile con client OpenAI-compatible. Per esempio, l'URL base
 ## Avvio
 
 1. Premi **Apri in Colab** qui sopra.
-2. In Colab scegli **Runtime → Change runtime type → T4 GPU** o un'altra GPU disponibile (il notebook originale indica A100; la disponibilità e la memoria variano).
+2. In Colab scegli **Runtime → Change runtime type → A100 GPU** o un'altra GPU disponibile.
 3. Esegui le celle in ordine e attendi il completamento della compilazione e del download.
 4. Copia l'URL `API Base URL` stampato dalla cella di avvio e usalo nel tuo client.
 
